@@ -1,55 +1,77 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
     <title>Student Information Form</title>
 </head>
 <body>
+
     <h2>Student Information Form</h2>
+
     <form action="/submit" method="post">
+
         <!-- Basic Details -->
-        <label for="name">Full Name:</label><br>
-        <input type="text" id="name" name="name" required><br><br>
+        <fieldset>
+            <legend>Basic Details</legend>
 
-        <label for="age">Age:</label><br>
-        <input type="number" id="age" name="age" required><br><br>
+            <label for="name">Full Name:</label><br>
+            <input type="text" id="name" name="name" placeholder="Enter full name" required><br><br>
 
-        <label for="gender">Gender:</label><br>
-        <select id="gender" name="gender" required>
-            <option value="">--Select--</option>
-            <option value="male">Male</option>
-            <option value="female">Female</option>
-            <option value="other">Other</option>
-        </select><br><br>
+            <label for="age">Age:</label><br>
+            <input type="number" id="age" name="age" min="3" max="100" required><br><br>
+
+            <label for="gender">Gender:</label><br>
+            <select id="gender" name="gender" required>
+                <option value="">--Select--</option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+                <option value="other">Other</option>
+            </select><br><br>
+        </fieldset>
 
         <!-- Academic Details -->
-        <label for="roll">Roll Number:</label><br>
-        <input type="text" id="roll" name="roll" required><br><br>
+        <fieldset>
+            <legend>Academic Details</legend>
 
-        <label for="class">Class/Grade:</label><br>
-        <input type="text" id="class" name="class" required><br><br>
+            <label for="roll">Roll Number:</label><br>
+            <input type="text" id="roll" name="roll" required><br><br>
 
-        <label for="section">Section:</label><br>
-        <input type="text" id="section" name="section"><br><br>
+            <label for="grade">Class / Grade:</label><br>
+            <input type="text" id="grade" name="grade" required><br><br>
+
+            <label for="section">Section:</label><br>
+            <input type="text" id="section" name="section"><br><br>
+        </fieldset>
 
         <!-- Contact Details -->
-        <label for="email">Email:</label><br>
-        <input type="email" id="email" name="email"><br><br>
+        <fieldset>
+            <legend>Contact Details</legend>
 
-        <label for="phone">Phone Number:</label><br>
-        <input type="tel" id="phone" name="phone"><br><br>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" placeholder="example@email.com"><br><br>
 
-        <label for="address">Address:</label><br>
-        <textarea id="address" name="address" rows="3" cols="30"></textarea><br><br>
+            <label for="phone">Phone Number:</label><br>
+            <input type="tel" id="phone" name="phone" placeholder="1234567890"><br><br>
+
+            <label for="address">Address:</label><br>
+            <textarea id="address" name="address" rows="3" cols="30"></textarea><br><br>
+        </fieldset>
 
         <!-- Extra Questions -->
-        <label for="hobbies">Hobbies:</label><br>
-        <input type="text" id="hobbies" name="hobbies"><br><br>
+        <fieldset>
+            <legend>Additional Information</legend>
 
-        <label for="goals">Future Goals:</label><br>
-        <textarea id="goals" name="goals" rows="3" cols="30"></textarea><br><br>
+            <label for="hobbies">Hobbies:</label><br>
+            <input type="text" id="hobbies" name="hobbies"><br><br>
 
-        <!-- Submit -->
+            <label for="goals">Future Goals:</label><br>
+            <textarea id="goals" name="goals" rows="3" cols="30"></textarea><br><br>
+        </fieldset>
+
+        <br>
         <input type="submit" value="Submit">
+
     </form>
+
 </body>
 </html>
